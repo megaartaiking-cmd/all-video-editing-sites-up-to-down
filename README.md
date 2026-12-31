@@ -35,6 +35,27 @@ Curated list of **video editing websites** — free online editors, stock footag
 *Keywords: free video editor, online video editing, stock footage, sound effects, subtitles*
 
 
+## A simple folder system for every edit
+
+Whichever editor above you pick, the project stays findable if every edit uses the same folders. Create this structure before you import anything:
+
+```text
+2026-12-31_lion-short/
+  01_raw/          camera clips and screen recordings, untouched
+  02_stock/        downloaded footage from Pexels, Pixabay, Coverr
+  03_audio/        music, sound effects, voiceover takes
+  04_graphics/     logos, overlays, subtitle files
+  05_exports/      finished renders, newest version last
+  06_thumbnail/    thumbnail drafts and the final pick
+```
+
+Rules that make it work:
+
+- **Raw means raw.** Never edit, rename, or delete inside `01_raw` — if a clip is unusable, ignore it in the timeline instead. You can always re-export; you cannot un-delete the only copy of a take.
+- **Number the folders.** The numbers keep them in workflow order in every file manager, so exports are never hiding above the footage.
+- **Version exports, do not overwrite.** `lion-short_v1.mp4`, `lion-short_v2.mp4` — when a platform rejects one or you spot a typo after uploading, the previous render is still there to compare.
+- **One project, one folder.** When the video is published, move the whole folder to an archive drive as-is. Six months later, re-editing means opening one folder, not hunting through Downloads.
+
 ## Pick by Your Project
 
 Not sure where to start? Match the tool to the job:
